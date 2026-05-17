@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bookings</title>
+    <style>
+        body{
+            font-family:Arial;
+            background:#f4f4f4;
+            margin:0;
+        }
+
+        header{
+            background:#2196F3;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+        form{
+            background:white;
+            width:400px;
+            margin:40px auto;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+        }
+
+        input,select{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        button{
+            background:#2196F3;
+            color:white;
+            border:none;
+            padding:10px;
+            width:100%;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tour Booking</h1>
+</header>
+
+<form>
+    <label>Name</label>
+    <input type="text" placeholder="Enter Name">
+
+    <label>Email</label>
+    <input type="email" placeholder="Enter Email">
+
+    <label>Select Package</label>
+    <select>
+        <option>Goa Package</option>
+        <option>Manali Package</option>
+        <option>Temple Tour</option>
+    </select>
+
+    <label>Travel Date</label>
+    <input type="date">
+
+    <button>Confirm Booking</button>
+</form>
+
+</body>
+</html>

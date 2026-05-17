@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tourism Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .content {
+            flex: 1;
+            padding: 20px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }.content {
+            background-image: url('background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+
+        .content::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.5); /* Light overlay */
+            z-index: 1;
+        }
+
+        .content * {
+            position: relative;
+            z-index: 2;
+        }
+
+    </style>
+</head>
+<body>
+    <header style="background-color: #af664c; color: white; padding: 15px; text-align: center; font-size: 24px;">Tourism Management System</header>
+    
+    <nav style="background-color: #333; padding: 10px; text-align: center;">
+        <a href="packages" style="color: white; text-decoration: none; padding: 10px;">Packages</a>
+        <a href="bookings.html" style="color: white; text-decoration: none; padding: 10px;">Bookings</a>
+        <a href="payment.html" style="color: white; text-decoration: none; padding: 10px;">Payment</a>
+        <a href="feedback.html" style="color: white; text-decoration: none; padding: 10px;">Feedback</a>
+        <a href="profile.html" style="color: white; text-decoration: none; padding: 10px;">Profile</a>
+
+    </nav>
+    
+    <div class="content" style="background-image: url('background1.jpg'); background-repeat: no-repeat; background-position:;">
+        <section style="text-align: center;">
+            <h2>Welcome to the Tourism Management System</h2>
+            <p>Explore the best tour packages, book accommodations, and manage your travel seamlessly.</p>
+        </section>
+        
+        <section style="display: flex; justify-content: center; gap: 20px;">
+            <div style="border: 1px solid #ccc; padding: 15px; width: 200px; text-align: center;">
+                <h3>Tour Packages</h3>
+                <p>View and select from a variety of tour packages.</p>
+                <a href="packages.html"><button style="background-color: #4CAF50; color: white; border: none; padding: 10px; cursor: pointer;">View Packages</button></a>
+            </div>
+            <div style="border: 1px solid #ccc; padding: 15px; width: 200px; text-align: center;">
+                <h3>Accommodation</h3>
+                <p>Find the best stays for your travel.</p>
+                <a href="accommodation.html"><button style="background-color: #4CAF50; color: white; border: none; padding: 10px; cursor: pointer;">View Stays</button></a>
+            </div>
+            <div style="border: 1px solid #ccc; padding: 15px; width: 200px; text-align: center;">
+                <h3>Transport</h3>
+                <p>Book transport for hassle-free travel.</p>
+                <a href="transport.html"><button style="background-color: #4CAF50; color: white; border: none; padding: 10px; cursor: pointer;">View Transport</button></a>
+            </div>
+        </section>
+        
+        <section style="display: flex; justify-content: center; gap: 20px; padding: 20px;">
+            <div style="border: 1px solid #ccc; padding: 15px; width: 200px; text-align: center;">
+                <h3>Virtual Reality Tours</h3>
+                <p>Experience destinations from your home.</p>
+                <a href="virtualRealityTours.html"><button style="background-color: #4CAF50; color: white; border: none; padding: 10px; cursor: pointer;">Start Tour</button></a>
+            </div>
+            <div style="border: 1px solid #ccc; padding: 15px; width: 200px; text-align: center;">
+                <h3>Destinations</h3>
+                <p>Discover amazing places to visit.</p>
+                <a href="destinations.html"><button style="background-color: #4CAF50; color: white; border: none; padding: 10px; cursor: pointer;">View Destinations</button></a>
+            </div>
+            <div style="border: 1px solid #ccc; padding: 15px; width: 200px; text-align: center;">
+                <h3>Health & Safety</h3>
+                <p>Check health and safety guidelines.</p>
+                <a href="healthSafetyTips.html"><button style="background-color: #4CAF50; color: white; border: none; padding: 10px; cursor: pointer;">View Guidelines</button></a>
+            </div>
+        </section>
+    </div>
+    
+    <footer>&copy; 2025 Tourism Management System</footer>
+</body>
+</html>
